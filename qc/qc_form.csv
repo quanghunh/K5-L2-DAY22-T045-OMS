@@ -1,0 +1,9 @@
+item,question,answer,evidence,reviewer
+1,Mọi person kể cả trẻ đã có box?,yes,"Soát 20 ảnh (tăng sáng wa05/wa09/wa12/wa16): không sót người; trẻ có box ở wa04-b2, wa05-b2, wa08-b2, wa13-b3, wa15-b3, wa17-b3, wa18-b2, wa20-b3; bản D sai lớp wa13 đã loại (review_log)",Huỳnh Nhật Quang
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,"Ghế trẻ trống có box: wa06-b1, wa07-b1, wa16-b1, wa17-b1, wa18-b3, wa20-b1; wa09-b2 ghế tối đã tăng sáng xác nhận",Huỳnh Nhật Quang
+3,Seat đúng seat map và trùng ghế có lý do?,yes,"Bản after: mọi box và skeleton khớp vị trí (trái ảnh S3, phải ảnh S5); đã sửa wa01-b1→S3, wa02-b1→S5, wa10-b2→S5, pose wa08/wa09/wa20→S5; mỗi skeleton có box person cùng ghế; không có S1/S2",Huỳnh Nhật Quang
+4,Age có căn cứ và ca nghi trẻ đã can_review?,no,"Age có căn cứ (trẻ trên ghế trẻ: wa04, 05, 08, 13, 15, 17, 18, 20); wa03 người lớn đã tắt can_review. Còn wa04-b2 và wa08-b2 là trẻ nhưng chưa bật can_review (R_CHILD_REVIEW_FLAG, reviewer chấp nhận giữ nguyên, xem review_log)",Huỳnh Nhật Quang
+5,Belt khớp bằng chứng nhìn thấy?,yes,"wa11-b2 đã sửa not_fastened; các person còn lại không thấy dây chéo vai–hông → not_fastened, ảnh tối (wa05, wa12, wa18) để unknown. Nguồn SVIRO không có nhãn belt nên Coach duyệt tay",Huỳnh Nhật Quang
+6,Item đủ cỡ và không phải bộ phận xe?,yes,"Item: wa10-b1, wa10-b2, wa12-b1, wa13-b1, wa19-b1, cạnh ngắn > 20 px, không phải bộ phận xe; wa16-b2 reviewer xem lại và đồng ý giữ",Huỳnh Nhật Quang
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,"Gán đôi 5 ảnh: IoU person/child_seat ≥ 0,81 (wa08, wa11, wa15, wa17). Quy ước occluded=true khi bị che hoặc cắt khung; lệch cờ occluded với bản D đã ghi review_log",Huỳnh Nhật Quang
+8,Đã lưu và export XML đủ thuộc tính?,yes,"Export CVAT for images 1.1 từng task A/B/C rồi gộp exports/after/oms.xml (20 ảnh, 41 box) và pose.xml (8 ảnh, 10 skeleton); checker after: n_error=0, n_review=8; compare before/after trong reports/compare",Huỳnh Nhật Quang

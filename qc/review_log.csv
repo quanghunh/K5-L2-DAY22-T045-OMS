@@ -1,0 +1,27 @@
+image,issue,status,reason,reviewer
+d22_wa01.jpg,box person b1 gán seat=S5 nhưng người ngồi ghế trái ảnh; pose p1 lại là S3 (lệch box–pose),fixed,"bản after: b1 seat=S3, khớp vị trí hông trái ảnh và pose S3 (Người A sửa)",Huỳnh Nhật Quang
+d22_wa02.jpg,box person b1 gán seat=S3 nhưng người ngồi ghế phải ảnh,fixed,"bản after: b1 seat=S5, khớp vị trí phải ảnh (Người A sửa)",Huỳnh Nhật Quang
+d22_wa03.jpg,R_PENDING: person b2 (S3) là người lớn cúi người nhưng bật can_review,fixed,bản after: người lớn S3 đã tắt can_review (Người A sửa),Huỳnh Nhật Quang
+d22_wa04.jpg,R_CHILD_REVIEW_FLAG: person b2 child trên ghế trẻ S3 chưa bật can_review,confirmed,"reviewer xác nhận là trẻ trên ghế trẻ S3; bản after chưa bật can_review, reviewer đã xem ảnh và chấp nhận giữ nguyên, cờ R_CHILD_REVIEW_FLAG còn lại",Huỳnh Nhật Quang
+d22_wa05.jpg,"R_PENDING: person b2 child (trẻ sơ sinh trong ghế trẻ S3, ảnh rất tối)",confirmed,tăng sáng thấy trẻ nhỏ trong ghế trẻ S3; age=child và can_review=true đúng,Huỳnh Nhật Quang
+d22_wa05.jpg,"pose p1 không có mốc đầu nào (ID 1–5 đều outside), chưa thỏa điều kiện scope",confirmed,"reviewer tăng sáng, không xác định được mốc đầu của trẻ sơ sinh trong ghế quay ngược; giữ skeleton, ghi UNCERTAIN_SCOPE để Coach đối chiếu",Huỳnh Nhật Quang
+d22_wa08.jpg,R_CHILD_REVIEW_FLAG: person b2 child trên ghế trẻ S3 chưa bật can_review (cả bản 1 và bản D),confirmed,"reviewer xác nhận là trẻ trên ghế trẻ S3; bản after chưa bật can_review, reviewer đã xem ảnh và chấp nhận giữ nguyên, cờ R_CHILD_REVIEW_FLAG còn lại",Huỳnh Nhật Quang
+d22_wa08.jpg,pose: 2 skeleton cùng seat=S3; skeleton p2 nằm trên người lớn ghế phải ảnh,fixed,"bản after: skeleton người lớn bên phải seat=S5, khớp box b3 (Người B sửa)",Huỳnh Nhật Quang
+d22_wa08.jpg,"gán đôi: child_seat b1 IoU 0,81 giữa hai bản",confirmed,"đối chiếu ảnh, hai box cùng vật, cùng lớp và seat; giữ box bản 1, chỉnh sát mép nếu cần",Huỳnh Nhật Quang
+d22_wa09.jpg,pose p1 gán seat=S3 nhưng người nằm ở ghế phải ảnh (box b1 S5); S3 chỉ có child_seat,fixed,"bản after: skeleton seat=S5, khớp box person S5 (Người B sửa)",Huỳnh Nhật Quang
+d22_wa10.jpg,item b2 (túi) gán seat=S4 nhưng nằm trên ghế phải ảnh,fixed,bản after: item b2 seat=S5 (Người B sửa),Huỳnh Nhật Quang
+d22_wa11.jpg,gán đôi: person b2 S5 belt unknown (bản 1) vs not_fastened (bản D),fixed,bản after: belt=not_fastened (Người C sửa),Huỳnh Nhật Quang
+d22_wa11.jpg,"gán đôi: cờ occluded của b1, b2 lệch giữa hai bản",confirmed,hai người bị khung ảnh cắt và che một phần; giữ occluded=true của bản 1,Huỳnh Nhật Quang
+d22_wa13.jpg,"gán đôi: bản D gán trẻ thành item và sót child_seat S3, không có pose",ignored,ảnh cho thấy trẻ trên ghế trẻ; giữ bản 1 (person child + child_seat S3 + pose),Huỳnh Nhật Quang
+d22_wa13.jpg,R_PENDING: person b3 child S3 bật can_review,confirmed,trẻ nhỏ trên ghế trẻ S3; can_review đúng,Huỳnh Nhật Quang
+d22_wa15.jpg,R_PENDING: person b3 child S5 bật can_review; bản D để can_review=false,confirmed,trẻ trên ghế trẻ S5; guideline yêu cầu bật can_review; giữ bản 1,Huỳnh Nhật Quang
+d22_wa16.jpg,"item b2 S3 nằm ở vùng tối, tăng sáng không thấy rõ vật",ignored,reviewer xem lại ảnh và đồng ý giữ box item S3,Huỳnh Nhật Quang
+d22_wa17.jpg,gán đôi: bản D gán ghế trẻ trống bên phải thành item S3,ignored,đây là ghế trẻ trống ở ghế phải ảnh; giữ child_seat S5 của bản 1,Huỳnh Nhật Quang
+d22_wa17.jpg,R_PENDING: person b3 child S3 bật can_review; bản D để false,confirmed,trẻ trên ghế trẻ S3; giữ can_review=true,Huỳnh Nhật Quang
+d22_wa18.jpg,R_PENDING: person b2 child S3 bật can_review,confirmed,trẻ nhỏ trong ghế trẻ S3; can_review đúng,Huỳnh Nhật Quang
+d22_wa20.jpg,R_PENDING: person b3 child S5 bật can_review,confirmed,trẻ trên ghế trẻ S5; can_review đúng,Huỳnh Nhật Quang
+d22_wa20.jpg,pose p1 gán seat=S3 nhưng skeleton nằm trên trẻ ở ghế phải ảnh (box b3 S5),fixed,"bản after: skeleton seat=S5, khớp box person b3 S5 (Người B sửa)",Huỳnh Nhật Quang
+d22_wa11.jpg,prelabel: person gán S1 (E_SEAT_LAYOUT),fixed,Người C đổi sang ghế đúng theo seat map; checker before không còn lỗi,Huỳnh Nhật Quang
+d22_wa12.jpg,prelabel: person thiếu belt (E_SCHEMA),fixed,Người C điền belt; checker before không còn lỗi,Huỳnh Nhật Quang
+d22_wa14.jpg,prelabel: 2 person cùng S3 (R_DUP_SEAT),fixed,ảnh chỉ có 1 người lớn ở S3; box trùng đã xóa,Huỳnh Nhật Quang
+d22_wa19.jpg,prelabel: person thiếu belt (E_SCHEMA),fixed,Người C điền belt; checker before không còn lỗi,Huỳnh Nhật Quang
