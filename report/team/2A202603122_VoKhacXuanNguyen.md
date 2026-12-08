@@ -1,7 +1,7 @@
 # Báo cáo cá nhân Day 22 OMS
 
 - Họ tên: Võ Khắc Xuân Nguyên
-- MSSV: 2A2020503122
+- MSSV: 2A202603122
 - Nhóm: T045
 - Vai trò: Người A, ảnh trống w01–w05, pose trên w01, w03, w04, w05.
 - Bộ ảnh: class-a, tiền tố `d22_wa`, ảnh SVIRO tổng hợp của camera Renault Zoe hàng sau.
